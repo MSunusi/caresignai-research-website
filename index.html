@@ -3,261 +3,256 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- EDIT: project name and description (see DEVELOPER_GUIDE.md, section 3) -->
-  <title>Nigerian Sign Languages Research | Nigerian Sign Language, Hausa Sign Language and more</title>
-  <meta name="description" content="Research on Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, built with Deaf communities.">
+  <title>Nigerian Sign Languages Research | NSL, Hausa Sign Language and indigenous sign languages</title>
+  <meta name="description" content="A research project on Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages: open, documented data and tools, built with Deaf communities.">
   <meta property="og:title" content="Nigerian Sign Languages Research">
-  <meta property="og:description" content="Research and open data for Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, built with Deaf communities.">
+  <meta property="og:description" content="Open, documented data and tools for Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, built with Deaf communities.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="media/nsl-sign-avatar-poster.jpg">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="utility">
+    <div class="wrap utility-row">
+      <span>Research project · Sign language data and technology for Nigeria</span>
+      <a href="mailto:sunusi@aims.ac.za">Contact the team</a>
+    </div>
+  </div>
+
   <header class="site-header">
-    <nav class="nav wrap" aria-label="Main">
+    <nav class="wrap nav" aria-label="Main">
       <a class="brand" href="#top">
-        <img src="images/favicon.svg" alt="" width="34" height="34">
-        <span>Nigerian Sign Languages <em>Research</em></span>
+        <img src="images/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">Nigerian Sign Languages <span>Research</span></span>
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="menu" id="menu">
+        <li><a href="#overview">Overview</a></li>
         <li><a href="#languages">Languages</a></li>
-        <li><a href="#findings">Findings</a></li>
-        <li><a href="#outputs">Outputs</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#people">People</a></li>
         <li><a href="#ethics">How we work</a></li>
-        <li><a href="#team">Team</a></li>
-        <li><a class="btn btn-small" href="#join">Get involved</a></li>
+        <li><a class="menu-cta" href="#join">Get involved</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Research launch · 2027</p>
-          <h1>Every Nigerian sign language deserves to be <span class="hl">seen, recorded and understood</span>.</h1>
-          <p class="lede">We are a research team studying Nigerian Sign Language and the indigenous sign languages of Nigeria. With Deaf communities, we build open, well-documented data and tools, starting with Nigerian Sign Language and Hausa Sign Language.</p>
-          <div class="cta-row">
-            <a class="btn" href="#languages">Our research programme</a>
-            <a class="btn btn-ghost" href="#join">Join as a Deaf contributor</a>
+    <!-- TITLE -->
+    <section class="title-band" id="top">
+      <div class="wrap">
+        <p class="crumbs">Research &rsaquo; Projects &rsaquo; Sign languages of Nigeria</p>
+        <h1>Nigerian Sign Languages: open data and AI with Deaf communities</h1>
+        <p class="title-lede">We build open, well-documented data and tools for Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, together with the Deaf people who use them.</p>
+      </div>
+    </section>
+
+    <div class="wrap layout">
+      <!-- ARTICLE -->
+      <article class="content">
+
+        <section id="overview" class="block">
+          <figure class="hero-media">
+            <video class="sign-video" autoplay muted loop playsinline controls preload="metadata"
+                   poster="media/nsl-sign-avatar-poster.jpg"
+                   aria-describedby="video-caption">
+              <source src="media/nsl-sign-avatar.mp4" type="video/mp4">
+            </video>
+            <figcaption id="video-caption">
+              <b>Sign language in motion.</b> An avatar repeats one sign from our Nigerian Sign Language healthcare collection (item NSL_0061). It follows the movement of a Deaf signer's recording without showing the signer, so contributors stay private. It is an illustration, not a dictionary entry.
+            </figcaption>
+          </figure>
+
+          <h2>Overview</h2>
+          <p>Sign languages are full languages, expressed with the hands, face and body. Nigeria's Deaf communities use Nigerian Sign Language and several indigenous sign languages, yet almost none of them has data that researchers and developers can use.</p>
+          <p>Our project starts with Nigerian Sign Language, where we have already collected more than 10,000 videos with Deaf signers, focused on healthcare. Next we will document Hausa Sign Language in northern Nigeria, and we will add other indigenous sign languages as funding allows. Every step is shaped and checked by Deaf people.</p>
+          <p>The project grows out of our systematic survey of African sign language datasets, which found that most existing data is small, closed and poorly documented.</p>
+        </section>
+
+        <section id="languages" class="block">
+          <h2>Languages in our programme</h2>
+          <div class="lang-list">
+            <div class="lang now">
+              <div class="lang-head"><span class="tag tag-now">Now</span><h3>Nigerian Sign Language (NSL)</h3></div>
+              <p>The sign language used by Deaf communities across Nigeria. More than 10,000 healthcare videos collected with Deaf signers; now being reviewed by Deaf reviewers and documented for release.</p>
+              <ol class="progress" aria-label="NSL dataset progress">
+                <li class="done">Collected</li><li>Deaf review</li><li>Datasheet</li><li>Baselines</li><li>Release</li>
+              </ol>
+            </div>
+            <div class="lang next">
+              <div class="lang-head"><span class="tag tag-next">Next</span><h3>Hausa Sign Language (Maganar Hannu)</h3></div>
+              <p>The indigenous sign language of the Deaf community in northern Nigeria, with its own vocabulary and grammar, passed from one generation to the next rather than taught in schools. Our survey found only one small image dataset for it.</p>
+              <ol class="progress" aria-label="Hausa Sign Language progress">
+                <li>Community meetings</li><li>Consent</li><li>Pilot recordings</li><li>Deaf review</li>
+              </ol>
+            </div>
+            <div class="lang later">
+              <div class="lang-head"><span class="tag tag-later">Later</span><h3>Other indigenous sign languages</h3></div>
+              <p>Yoruba Sign Language, Bura Sign Language and others used by Deaf communities in Nigeria have little or no data. We will work with each community on its own terms as funding comes.</p>
+            </div>
           </div>
-        </div>
-        <aside class="hero-card" aria-label="Research at a glance">
-          <div class="stat"><b>10,000+</b><span>Nigerian Sign Language videos collected</span></div>
-          <div class="stat"><b>48</b><span>African sign language datasets reviewed in our survey</span></div>
-          <div class="stat"><b>2</b><span>languages in our programme now: NSL and Hausa Sign Language</span></div>
-        </aside>
-      </div>
-      <div class="wrap">
-        <!-- EDIT: replace with the real NSL video when it is recorded -->
-        <div class="nsl-video" role="note">
-          <span class="nsl-icon" aria-hidden="true">▶</span>
-          <div>
-            <b>This page in Nigerian Sign Language</b>
-            <span>A signed video introduction is coming soon.</span>
+        </section>
+
+        <section id="findings" class="block">
+          <h2>What our survey found</h2>
+          <p>We systematically mapped image and video datasets for African sign languages published between 2015 and 2026.</p>
+          <dl class="stats">
+            <div><dt>48</dt><dd>peer-reviewed papers that introduce a dataset</dd></div>
+            <div><dt>16 / 54</dt><dd>African countries with at least one dataset</dd></div>
+            <div><dt>83%</dt><dd>of datasets contain only isolated signs, often fingerspelling</dd></div>
+            <div><dt>6.5</dt><dd>median number of signers, where reported</dd></div>
+            <div><dt>17%</dt><dd>of datasets (8) can be downloaded</dd></div>
+            <div><dt>4 / 16</dt><dd>median documentation score on our rubric</dd></div>
+          </dl>
+        </section>
+
+        <section id="publications" class="block">
+          <h2>Publications</h2>
+          <ol class="pubs">
+            <li>
+              <p class="pub-title">A Comprehensive Survey of African Sign Languages: Datasets, Resources, Challenges, and the Way Forward.</p>
+              <p class="pub-authors">S. I. Muhammad, I. I. Tijjani, S. H. Imam, A. A. Khalid, A. Abubakar, M. B. Aliyu, Z. A. Adam, I. Abdulmumin and S. H. Muhammad. 2026. arXiv preprint.</p>
+              <p class="pub-links">
+                <!-- EDIT: replace with the arXiv abstract link when it is live -->
+                <span class="pill">arXiv link coming soon</span>
+                <a href="https://github.com/MSunusi/open-african-sign-languages-resources" target="_blank" rel="noopener">Data and code</a>
+              </p>
+            </li>
+          </ol>
+          <h3 class="sub">Resources</h3>
+          <ul class="resources">
+            <li><a href="https://github.com/MSunusi/open-african-sign-languages-resources" target="_blank" rel="noopener">Open African Sign Language Resources</a>: every African sign language dataset, paper and tool we found, with our search, screening and extraction sheet.</li>
+            <li><a href="https://github.com/MSunusi/open-african-sign-languages-resources/tree/main/templates/data-collection" target="_blank" rel="noopener">Data collection templates</a>: signer sheet, video sheet and datasheet, developed in consultation with Deaf community members.</li>
+          </ul>
+        </section>
+
+        <section id="people" class="block">
+          <h2>People</h2>
+          <!-- EDIT: add photos to images/team/ and replace the initials blocks (see DEVELOPER_GUIDE.md) -->
+          <h3 class="sub">Principal investigator</h3>
+          <div class="people">
+            <div class="person">
+              <img src="images/team/shamsuddeen.jpg" alt="Portrait of Shamsuddeen Hassan Muhammad" width="600" height="600" loading="lazy">
+              <div><p class="name">Shamsuddeen Hassan Muhammad</p><p class="role">Principal investigator</p><p class="org">Imperial College London, UK</p></div>
+            </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- LANGUAGES -->
-    <section class="section" id="languages">
-      <div class="wrap">
-        <p class="eyebrow">Our programme</p>
-        <h2>One language at a time, as funding allows</h2>
-        <p class="section-lede">Nigeria's Deaf communities use more than one sign language. We start where we already have data and expand to indigenous sign languages that are rarely recorded.</p>
-        <div class="lang-grid">
-          <article class="lang-card now">
-            <span class="badge">Now</span>
-            <h3>Nigerian Sign Language (NSL)</h3>
-            <p>The sign language used by Deaf communities across Nigeria. We have collected more than 10,000 videos with Deaf signers, focused on healthcare, and are now checking and documenting them for release.</p>
-            <ul class="steps">
-              <li class="done">Videos collected</li>
-              <li>Deaf review of every video</li>
-              <li>Datasheet and licence</li>
-              <li>Baseline models</li>
-              <li>Open release</li>
-            </ul>
-          </article>
-          <article class="lang-card next">
-            <span class="badge badge-next">Next</span>
-            <h3>Hausa Sign Language (Maganar Hannu)</h3>
-            <p>The indigenous sign language of the Deaf community in northern Nigeria, with its own vocabulary and grammar, passed from one generation to the next rather than taught in schools. We are planning its first data collection with Deaf signers in the north.</p>
-            <ul class="steps">
-              <li>Community meetings and consent</li>
-              <li>Pilot recordings</li>
-              <li>Deaf review and documentation</li>
-            </ul>
-          </article>
-          <article class="lang-card later">
-            <span class="badge badge-later">Later</span>
-            <h3>Other indigenous sign languages</h3>
-            <p>More sign languages are used by Deaf communities in Nigeria and are almost absent from research. We will add them as funding comes, working with each community on its own terms.</p>
-            <a class="text-link" href="#join">Know a community we should work with? →</a>
-          </article>
-        </div>
-      </div>
-    </section>
+          <h3 class="sub">Core team</h3>
+          <div class="people">
+            <div class="person">
+              <img src="images/team/sunusi.jpg" alt="Portrait of Sunusi Ibrahim Muhammad" width="600" height="600" loading="lazy">
+              <div><p class="name">Sunusi Ibrahim Muhammad</p><p class="role">AI research lead</p><p class="org">African Institute for Mathematical Sciences (AIMS), South Africa</p></div>
+            </div>
+            <div class="person">
+              <img src="images/team/zulkifil.jpg" alt="Portrait of Zulkifil Aminu Adam" width="600" height="600" loading="lazy">
+              <div><p class="name">Zulkifil Aminu Adam</p><p class="role">Deaf community lead and domain expert</p><p class="org">Bayero University Kano, Nigeria</p></div>
+            </div>
+            <div class="person">
+              <img src="images/team/ismail.jpg" alt="Portrait of Ismail Ismail Tijjani" width="600" height="600" loading="lazy">
+              <div><p class="name">Ismail Ismail Tijjani</p><p class="role">Researcher</p><p class="org">Chulalongkorn University, Bangkok, Thailand</p></div>
+            </div>
+            <div class="person">
+              <img src="images/team/muhammad-bashir.jpg" alt="Portrait of Muhammad Bashir Aliyu" width="600" height="600" loading="lazy">
+              <div><p class="name">Muhammad Bashir Aliyu</p><p class="role">Researcher, operations</p><p class="org">Kano State University of Technology Wudil, Nigeria</p></div>
+            </div>
+          </div>
 
-    <!-- FINDINGS -->
-    <section class="section alt" id="findings">
-      <div class="wrap">
-        <p class="eyebrow">Why this research</p>
-        <h2>African sign language data is small, closed and scattered</h2>
-        <p class="section-lede">Our systematic survey of image and video datasets for African sign languages (2015–2026) found 48 peer-reviewed papers that introduce a dataset. The median dataset scores 4 out of 16 on our documentation rubric.</p>
-        <div class="finding-grid">
-          <div class="finding"><b>16 / 54</b><span>African countries with at least one dataset</span></div>
-          <div class="finding"><b>83%</b><span>of datasets contain only isolated signs, often fingerspelling</span></div>
-          <div class="finding"><b>6.5</b><span>median number of signers, where reported</span></div>
-          <div class="finding"><b>8</b><span>datasets capture continuous signing</span></div>
-          <div class="finding"><b>17%</b><span>of datasets (8) can be downloaded</span></div>
-          <div class="finding"><b>0</b><span>healthcare datasets for Nigerian Sign Language in our survey</span></div>
-        </div>
-      </div>
-    </section>
+          <h3 class="sub">Collaborators</h3>
+          <div class="people">
+            <div class="person">
+              <span class="initials" aria-hidden="true">SI</span>
+              <div><p class="name">Sukairaj Hafiz Imam</p><p class="role">Researcher</p><p class="org">King Mongkut's University of Technology Thonburi, Thailand</p></div>
+            </div>
+            <div class="person">
+              <span class="initials" aria-hidden="true">AK</span>
+              <div><p class="name">Abubakar Auwal Khalid</p><p class="role">Researcher</p><p class="org">Usmanu Danfodiyo University Sokoto, Nigeria</p></div>
+            </div>
+            <div class="person">
+              <span class="initials" aria-hidden="true">AA</span>
+              <div><p class="name">Abdulhamid Abubakar</p><p class="role">Researcher</p><p class="org">Nasarawa State University Keffi, Nigeria</p></div>
+            </div>
+            <div class="person">
+              <span class="initials" aria-hidden="true">IA</span>
+              <div><p class="name">Idris Abdulmumin</p><p class="role">Researcher</p><p class="org">University of Pretoria, South Africa</p></div>
+            </div>
+          </div>
+        </section>
 
-    <!-- OUTPUTS -->
-    <section class="section" id="outputs">
-      <div class="wrap">
-        <p class="eyebrow">Outputs</p>
-        <h2>What we have released</h2>
-        <div class="output-grid">
-          <article class="output">
-            <h3>Survey of African sign language datasets</h3>
-            <p>A systematic mapping (PRISMA-ScR) of datasets for African sign languages, with a documentation rubric and recommendations for future datasets.</p>
-            <!-- EDIT: add the arXiv link when the paper is posted -->
-            <span class="pill">Paper coming soon on arXiv</span>
-          </article>
-          <article class="output">
-            <h3>Open African Sign Language Resources</h3>
-            <p>An open list of datasets, papers and tools for African sign languages, with our search, screening and extraction data.</p>
-            <a class="text-link" href="https://github.com/MSunusi/open-african-sign-languages-resources" target="_blank" rel="noopener">Browse on GitHub →</a>
-          </article>
-          <article class="output">
-            <h3>Data collection templates</h3>
-            <p>Signer and recording sheets, a column guide and a datasheet, reviewed by Deaf community members, free for anyone collecting sign language data.</p>
-            <a class="text-link" href="https://github.com/MSunusi/open-african-sign-languages-resources/tree/main/templates/data-collection" target="_blank" rel="noopener">Use the templates →</a>
-          </article>
-          <article class="output">
-            <h3>Nigerian Sign Language healthcare dataset</h3>
-            <p>More than 10,000 videos of healthcare signs and phrases, being checked by Deaf reviewers and documented for release as openly as signers' consent allows.</p>
-            <span class="pill">In curation</span>
-          </article>
-        </div>
-      </div>
-    </section>
+        <section id="ethics" class="block">
+          <h2>How we work</h2>
+          <ol class="principles">
+            <li><b>Deaf people lead.</b> A Deaf researcher leads community engagement, and Deaf reviewers check every video.</li>
+            <li><b>Consent in sign language.</b> Signers choose separately whether their videos are used for research, shared publicly or shown in papers. "Not sure" is an answer.</li>
+            <li><b>Privacy first.</b> We show signs through avatars or with permission only; contributors' own videos are never published without their consent.</li>
+            <li><b>Fair credit.</b> Contributors choose payment, authorship, or both.</li>
+            <li><b>Respect for variation.</b> We record where signers live and how they sign, and keep local variants rather than correcting them.</li>
+            <li><b>Honest results.</b> Models are tested on signers they have never seen.</li>
+          </ol>
+        </section>
 
-    <!-- ETHICS -->
-    <section class="section alt" id="ethics">
-      <div class="wrap two-col">
-        <div>
-          <p class="eyebrow">How we work</p>
-          <h2>With Deaf communities, not just about them</h2>
-          <p class="section-lede">These are the rules every project in our programme follows.</p>
-        </div>
-        <ol class="principles">
-          <li><b>Deaf people lead.</b> A Deaf researcher leads community engagement, and Deaf reviewers check every video.</li>
-          <li><b>Consent in sign language.</b> Signers choose separately whether their videos are used for research, shared publicly or shown in papers. "Not sure" is an answer.</li>
-          <li><b>Fair credit.</b> Contributors choose payment, authorship, or both.</li>
-          <li><b>Respect for variation.</b> We record where signers live and how they sign, and keep local variants rather than correcting them.</li>
-          <li><b>Honest results.</b> Models are tested on signers they have never seen.</li>
-          <li><b>Open where consent allows.</b> Data is released with a datasheet and a clear licence.</li>
-        </ol>
-      </div>
-    </section>
+        <section id="join" class="block join">
+          <h2>Get involved</h2>
+          <div class="join-grid">
+            <div>
+              <h3>Deaf signers and associations</h3>
+              <p>Share your signs, review videos, or tell us about your community's sign language.</p>
+              <a class="btn" href="https://chat.whatsapp.com/GlBtHSQ0CSEJoQAfepkPV2" target="_blank" rel="noopener">Join our WhatsApp community</a>
+            </div>
+            <div>
+              <h3>Researchers, funders and partners</h3>
+              <p>Co-author, share data, or support open data for Hausa Sign Language and other indigenous sign languages.</p>
+              <a class="btn btn-outline" href="mailto:sunusi@aims.ac.za">Email the team</a>
+            </div>
+          </div>
+        </section>
+      </article>
 
-    <!-- TEAM -->
-    <section class="section" id="team">
-      <div class="wrap">
-        <p class="eyebrow">Research team</p>
-        <h2>The people behind the research</h2>
-        <!-- EDIT: confirm names, surnames and roles (DEVELOPER_GUIDE.md, section 3) -->
-        <div class="team-grid">
-          <article class="person">
-            <img src="images/team/shamsuddeen.jpg" alt="Portrait of Dr Shamsuddeen" width="600" height="600" loading="lazy">
-            <p class="role">Principal investigator</p>
-            <h3>Dr Shamsuddeen</h3>
-            <p>Leads the research programme and supervises its scientific work.</p>
-          </article>
-          <article class="person">
-            <img src="images/team/sunusi.jpg" alt="Portrait of Sunusi Ibrahim Muhammad" width="600" height="600" loading="lazy">
-            <p class="role">AI research lead</p>
-            <h3>Sunusi Ibrahim Muhammad</h3>
-            <p>Leads dataset design and curation, recognition and generation models, and the survey of African sign language datasets.</p>
-          </article>
-          <article class="person">
-            <img src="images/team/zulkifulu.jpg" alt="Portrait of Zulkifulu" width="600" height="600" loading="lazy">
-            <p class="role">Deaf community lead</p>
-            <h3>Zulkifulu</h3>
-            <p>Deaf researcher and domain expert. Leads engagement with Deaf communities, signer recruitment and Deaf review.</p>
-          </article>
-          <article class="person">
-            <img src="images/team/ismail.jpg" alt="Portrait of Ismail" width="600" height="600" loading="lazy">
-            <p class="role">Researcher</p>
-            <h3>Ismail</h3>
-            <p>Contributes to the research and leads partnerships with organisations and funders.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- JOIN -->
-    <section class="section join" id="join">
-      <div class="wrap">
-        <p class="eyebrow eyebrow-light">Get involved</p>
-        <h2>Work with us</h2>
-        <div class="join-grid">
-          <article class="join-card">
-            <h3>Deaf signers and associations</h3>
-            <p>Share your signs, review videos, or tell us about your community's sign language.</p>
-            <a class="btn btn-light" href="https://chat.whatsapp.com/GlBtHSQ0CSEJoQAfepkPV2" target="_blank" rel="noopener">Join our WhatsApp community</a>
-          </article>
-          <article class="join-card">
-            <h3>Researchers</h3>
-            <p>Co-author, share data, or add a resource to the open list.</p>
-            <!-- EDIT: research email address -->
-            <a class="btn btn-light" href="mailto:research@example.com">Email the team</a>
-          </article>
-          <article class="join-card">
-            <h3>Funders and partners</h3>
-            <p>Support open, Deaf-led data for Nigeria's sign languages, starting with Hausa Sign Language.</p>
-            <a class="btn btn-light" href="mailto:research@example.com">Talk to us</a>
-          </article>
-        </div>
-      </div>
-    </section>
+      <!-- SIDEBAR: project facts, like a university project page -->
+      <aside class="facts" aria-label="Project facts">
+        <h2>Project facts</h2>
+        <dl>
+          <dt>Principal investigator</dt><dd>Shamsuddeen Hassan Muhammad</dd>
+          <dt>Research lead</dt><dd>Sunusi Ibrahim Muhammad</dd>
+          <dt>Languages</dt><dd>Nigerian Sign Language (now)<br>Hausa Sign Language (next)<br>Other indigenous sign languages (later)</dd>
+          <dt>Data so far</dt><dd>10,000+ NSL videos with Deaf signers</dd>
+          <dt>Started</dt><dd>2026</dd>
+          <dt>Funding</dt><dd>Open to funders and partners</dd>
+          <dt>Contact</dt><dd><a href="mailto:sunusi@aims.ac.za">sunusi@aims.ac.za</a></dd>
+          <dt>Code and data</dt><dd><a href="https://github.com/MSunusi/open-african-sign-languages-resources" target="_blank" rel="noopener">GitHub repository</a></dd>
+        </dl>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="footer-brand">Nigerian Sign Languages <em>Research</em></p>
-        <p>Research on Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, with Deaf communities.</p>
+        <p class="footer-brand">Nigerian Sign Languages Research</p>
+        <p>Open data and AI for Nigerian Sign Language, Hausa Sign Language and other indigenous sign languages, built with Deaf communities.</p>
       </div>
       <div>
-        <h4>Links</h4>
+        <h3>Links</h3>
+        <a href="#publications">Publications</a>
         <a href="https://github.com/MSunusi/open-african-sign-languages-resources" target="_blank" rel="noopener">Open resources on GitHub</a>
         <a href="https://chat.whatsapp.com/GlBtHSQ0CSEJoQAfepkPV2" target="_blank" rel="noopener">Deaf community (WhatsApp)</a>
-        <a href="mailto:research@example.com">research@example.com</a>
       </div>
       <div>
-        <h4>Partner</h4>
-        <!-- OPTIONAL: keep or remove (DEVELOPER_GUIDE.md, section 3) -->
-        <a href="https://caresignai.com" target="_blank" rel="noopener">CareSign AI: healthcare communication for Deaf patients</a>
+        <h3>Partner</h3>
+        <a href="https://caresignai.com" target="_blank" rel="noopener">CareSign AI</a>
+        <p class="small">Healthcare communication for Deaf patients</p>
       </div>
     </div>
     <div class="wrap footer-bottom">
-      <span>© <span id="year">2027</span> Nigerian Sign Languages Research</span>
-      <span>Content may be shared with credit.</span>
+      <span>© <span id="year">2026</span> Nigerian Sign Languages Research</span>
+      <span>Last updated: 27 December 2026</span>
     </div>
   </footer>
 

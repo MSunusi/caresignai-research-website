@@ -19,3 +19,11 @@
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+// Respect "reduce motion": do not autoplay the sign video.
+(function () {
+  var v = document.querySelector('.sign-video');
+  if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    v.removeAttribute('autoplay'); v.pause();
+  }
+})();
