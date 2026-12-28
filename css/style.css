@@ -98,6 +98,13 @@ p+p{margin-top:12px;}
 .name{font-weight:600; color:var(--ink); font-size:16px;}
 .role{color:var(--blue); font-size:14px; font-weight:500; margin-top:2px !important;}
 .org{color:var(--muted); font-size:14px; margin-top:2px !important;}
+.name a{color:var(--ink); text-decoration:none;} .name a:hover{color:var(--blue); text-decoration:underline;}
+.bio{color:var(--text); font-size:14px; margin-top:6px !important;}
+.links{margin-top:6px !important; font-size:13.5px;}
+.links a{display:inline-flex; align-items:center; gap:5px; color:var(--blue); font-weight:600; text-decoration:none;}
+.links a:hover{text-decoration:underline;}
+.people-pi{grid-template-columns:1fr;}
+.people-pi .person img{width:120px; height:120px;}
 
 /* Principles */
 .principles{list-style:none; counter-reset:p;}
