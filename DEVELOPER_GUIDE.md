@@ -10,8 +10,8 @@ A separate, static website for our research on Nigerian Sign Language, Hausa Sig
 | `css/style.css` | All styles and mobile layouts |
 | `js/main.js` | Mobile menu, footer year, and no autoplay for visitors who choose "reduce motion" |
 | `images/team/` | Square team photos (600 × 600 px) |
-| `media/nsl-sign-avatar.mp4` and `-poster.jpg` | The avatar video and its still image |
-| `tools/avatar_render.py` | The script that draws the avatar video (see below) |
+| `media/zulkifil-welcome.mp4`, `-poster.jpg`, `.en.vtt` | The welcome video in NSL (no sound), its still image and its English captions |
+| `tools/avatar_render.py` | An older script that draws a simple avatar video; not used on the page now |
 
 The layout follows university project pages (for example KTH's SIGNBOT page): title, media, overview, publications, people with photo, role and affiliation, and a facts box with the principal investigator, languages, funding and contact.
 
@@ -24,17 +24,17 @@ The layout follows university project pages (for example KTH's SIGNBOT page): ti
 - **Progress on a language.** Add `class="done"` to a step in its `<ol class="progress">`.
 - **Last updated date.** Change it in the footer when you publish changes.
 
-## The avatar video
+## The welcome video
 
-The video shows an avatar, not a real person. It imitates the hand movement of one sign from our NSL collection (NSL_0061): hand positions were read by eye at 14 moments of the original recording and the avatar moves smoothly between them. The original recording is **not** in this repository and must never be added: contributors' videos are published only with their consent.
+The page opens with Zulkifil Aminu Adam, our Deaf community lead, introducing the project in Nigerian Sign Language. He recorded it for the website and agreed to its publication. The file has **no sound track**; the English text is shown as captions (`media/zulkifil-welcome.en.vtt`) and written out in full below the video.
 
-To make an avatar for another sign, copy `tools/avatar_render.py`, change the keyframes list `K` (time, right hand, left hand, face), and run:
+- **Change caption timing or text:** edit the times and lines in the `.vtt` file. The times were estimated from the signing; Zulkifil should confirm them.
+- **Replace the video:** remove the sound first, so the page never plays audio: `ffmpeg -i new.mp4 -map 0:v:0 -c:v copy -an -movflags +faststart media/zulkifil-welcome.mp4`, make a poster with `ffmpeg -ss 5 -i new.mp4 -frames:v 1 -q:v 3 media/zulkifil-welcome-poster.jpg`, then update the captions.
+- Contributors' dataset videos are never put on this site; only people who recorded a video for the site and agreed to it appear here.
 
-```
-python3 tools/avatar_render.py media/new-sign.mp4
-```
+## Avatar videos (not used on the page now)
 
-It needs Python 3 with OpenCV and NumPy, and ffmpeg.
+`tools/avatar_render.py` draws a simple avatar from hand keyframes (`python3 tools/avatar_render.py media/new-sign.mp4`; needs Python 3 with OpenCV and NumPy, and ffmpeg).
 
 **Better avatars later.** For realistic 3D avatars, the STS mocap project (Swedish Sign Language) records signers in a motion-capture suit, saves the motion as BVH files, and renders it on an Unreal Engine MetaHuman. A cheaper route for us: estimate body, hand and face keypoints from our videos with MediaPipe Holistic, convert them to BVH, and retarget them to a free avatar in Blender. Have Deaf reviewers check every avatar sign before it is published.
 
